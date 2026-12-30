@@ -24,7 +24,7 @@
   },
   "dependencies": {
     "@axe-core/playwright": "^4.10.0",
-    "@fontsource/maven-pro": "^5.0.16",
+    "@fontsource/maven-pro": "^6.0.0",
     "@heroicons/react": "^2.1.5",
     "@mdx-js/react": "^3.0.1",
     "@sindresorhus/slugify": "^4.0.0",
