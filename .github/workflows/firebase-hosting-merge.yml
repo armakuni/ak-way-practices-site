@@ -64,7 +64,7 @@ jobs:
           node-version-file: package.json
       - run: npm install && npm run build
       - run: openssl rand -hex 12 > public/aa-releaseid
-      - uses: FirebaseExtended/action-hosting-deploy@500ac625ca2dd40cbd15f7659af953801858032a # v0
+      - uses: FirebaseExtended/action-hosting-deploy@29553fc0f0df023a63adbadd02d89f8e4011932a # v0
         id: deploy
         with:
           repoToken: ${{ secrets.GITHUB_TOKEN }}
@@ -106,7 +106,7 @@ jobs:
           node-version-file: package.json
       - run: npm install && npm run build
       - run: openssl rand -hex 12 > public/aa-releaseid
-      - uses: FirebaseExtended/action-hosting-deploy@500ac625ca2dd40cbd15f7659af953801858032a # v0
+      - uses: FirebaseExtended/action-hosting-deploy@29553fc0f0df023a63adbadd02d89f8e4011932a # v0
         id: deploy
         with:
           repoToken: ${{ secrets.GITHUB_TOKEN }}
